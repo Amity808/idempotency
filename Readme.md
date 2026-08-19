@@ -1,6 +1,6 @@
 # Designing Idempotent Payment APIs: How to Stop Double Debits
 
-Building a system that move money around, you did have ask yourself *what happen if a user hit transfer button twice or transfer certain amount twice?*. Or a situation where a client makes a request, the server debits the user account, but the client never receives a response from the server, and the client retries the same request; this can result in the user account being debited twice or more. Another situation is a retry policy in which an upstream payment gateway fired the same webhook multiple times and never received a 200 in time. 
+Building a system that moves money around, you do have to ask yourself what happens if a user hits the transfer button twice or transfers a certain amount twice. Or a situation where a client makes a request, the server debits the user account, but the client never receives a response from the server and then retries the same request; this can result in the user account being debited twice or more. Another situation is a retry policy in which an upstream payment gateway fired the same webhook multiple times and never received a 200 in time.
 
 
 
